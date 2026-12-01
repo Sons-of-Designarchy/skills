@@ -21,6 +21,7 @@ MANAGED_SKILLS=(
   "soda-yardzen:soda-yardzen.md"
   "soda-fawnroad:soda-fawnroad.md"
   "soda-tdm:soda-tdm.md"
+  "soda-learnland:soda-learnland.md"
   "soda-help:soda-help.md"
   "soda-quote:soda-quote.md"
   "soda-ops:soda-ops.md"
@@ -38,6 +39,7 @@ Casa Soda — quick reference
     /soda-yardzen    Yardzen project guide (build-marketplace, sandboxes)
     /soda-fawnroad   Fawnroad project guide (apps/web)
     /soda-tdm        Tierra de Monte Shopify theme + Karla/Dan hand-off loop
+    /soda-learnland  Learn Land (Jorge) — AI video editor: user flows + simple app
     /soda-help       This quick reference, inside Claude Code
     /screens         Screenshot QA at fixed viewports
     /soda-quote      Client quotes and pricing

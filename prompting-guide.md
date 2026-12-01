@@ -11,7 +11,7 @@ This is the **common core**: who Dan is, how to work with him, and the rules tha
 Before any tool call, agent, artifact or doc, check the session's account
 (`userEmail` in the session context). Yardzen work runs on `@yardzen.com`.
 **Everything else (Casa Soda, Tierra de Monte, PerfectlyRad, Prudence, Finsera,
-Fawnroad, La Vase, quotes, ops) runs on the Casa Soda account
+Fawnroad, La Vase, Learn Land, quotes, ops) runs on the Casa Soda account
 (`hola@casasoda.com`).** If they don't match, the first line of your reply is:
 "This session is on the <X> account — run `/login` with <Y> before I start."
 No research, no agents, no artifacts, not even "the quick part".
@@ -96,6 +96,7 @@ That's it. `setup.sh` creates all the skill symlinks, installs nvm if you don't 
 | `/soda-finsera` | Working on Finsera (dashboard, thematic-baskets, portfolios, design-system) |
 | `/soda-yardzen` | Working on Yardzen (build-marketplace, design sandbox, back-office) |
 | `/soda-fawnroad` | Working on Fawnroad (apps/web) |
+| `/soda-learnland` | Working on Learn Land (Jorge's AI video editor — user flows + simple app) |
 | `/soda-help` | Quick reference — ports, commands, troubleshooting, "what do I run?" |
 | `/screens` | Screenshot QA — capture any app at desktop + mobile viewports |
 | `/soda-quote` | Client quotes and pricing |
@@ -938,5 +939,6 @@ The per-project guides that used to live in this file are now their own skills. 
 | **Finsera** | `/soda-finsera` | Turborepo + MUI 7 stack, `@local/finsera-core`, theme system, thematic-baskets architecture, PostHog, GitLab workflow, Node 20.19.x |
 | **Yardzen** | `/soda-yardzen` | NX monorepo + Next.js 15, Contentful, GraphQL codegen, design sandbox + back-office deploys, `@yz-ds` assets, yardzen-shop Typography rules |
 | **Fawnroad** | `/soda-fawnroad` | React 19 + Vite + Wouter + Hono stack, design system + `fr-*` classes, magic-link auth, GraphQL-only data layer, UX Testing Bible, active flows |
+| **Learn Land** | `/soda-learnland` | Jorge's AI video editor: scope, 2-week timeline (1–15 Dec 2026), flow-mapping process, ClickUp structure, open questions for Jorge |
 
 If the skill isn't installed on this machine, run `bash ~/projects/soda/skills/setup.sh` (see Setup section at the top).
