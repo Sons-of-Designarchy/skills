@@ -8,119 +8,55 @@ Learn Land runs on the **Casa Soda account** (`hola@casasoda.com`), never the Ya
 
 ---
 
-## Client
+## Client and product
 
 | | |
 |---|---|
-| Client | Jorge |
-| Project | **Learn Land** — online AI video editor |
-| Owner at Soda | Dan |
-| Contact | Jorge — TODO: email / WhatsApp / preferred channel |
-| Company / legal name | TODO |
+| Client | Jorge (code: backend, AI engine, features, data model, API) |
+| Brand and PM | Saga (brand, narrative, tone and voice, quality, project management) |
+| Product | **animOS**: Learn Land's operating system for AI animation in the browser. A director takes an episode from script to finished video; AI generates, a human approves. |
+| Soda | Dan (product lead, flows, UI, frontend). Karla (QA) and Said (design QA) part time from Dec 7. |
 
-> TODO confirm: is this the same Jorge as Fawnroad (he wrote Fawnroad's `docs/specs/*/user-stories.md`)? If yes, Learn Land is a new project for an existing client and lives next to his existing records; if not, it is a new client.
+## Repos
 
-## What it is
+| Repo | What | Visibility |
+|---|---|---|
+| `Subject-to-Change-Co/animos-app` | The work: UI system rules, copy deck, layouts (wireframes), project context, questions for Jorge. Start here. | Private, client org (Dan is admin) |
+| `Sons-of-Designarchy/learnland-internal` | Soda only: budget, internal calls, our reviews. Never copy into the client repo. | Private |
+| `Subject-to-Change-Co/animos-comfy-pipeline` | Jorge's ComfyUI render pipeline (Python). Reference only. | Private, client org |
 
-An online AI video editor. **The software is already built**, but it has **no user flows and no simple app experience**: the features exist, there is no clear path through them for a user.
-
-Soda's job is not to rebuild the engine. It is to give the existing product a shape a user can follow:
-
-1. **Phase 1 — Map.** Inventory every feature that exists today and map it into clear user flows (current state).
-2. **Phase 2 — Simplify.** Design a simple app on top of those flows: proposed flows, information architecture, wireframes, UI.
-
-## Scope
-
-In scope (2 weeks):
-- Access + inventory of the existing software
-- Current-state user flows (everything the product can do today, as flows)
-- Proposed / simplified flows
-- Information architecture of the simple app
-- Wireframes of the simple app
-- UI design of the simple app
-- Review with Jorge + handoff
-
-Not in scope unless Jorge and Dan agree otherwise (TODO confirm):
-- Backend / AI engine changes
-- Frontend implementation of the new app (Phase 3?)
-- Branding
+Local paths on Dan's machine: `~/projects/soda/learnland/animos-app`, `~/projects/soda/learnland/soda-internal`.
 
 ## Timeline
 
 | Date | Milestone |
 |---|---|
-| 2026-12-01 (Tue) | Kickoff + accesos. Start mapping current flows (Phase 1, day 1) |
-| 2026-12-01 → 12-03 | Feature inventory + current flows |
-| 2026-12-04 → 12-08 | Proposed / simplified flows + information architecture |
-| 2026-12-08 → 12-11 | Wireframes |
-| 2026-12-11 → 12-15 | UI design |
-| 2026-12-15 (Tue) | Review with Jorge + handoff |
+| Dec 1 | Kickoff, artifact review with Jorge and Saga |
+| Dec 1 to 4 | Dan alone: full user flow, screens and patterns, first prototype |
+| Mon Dec 7 | Meeting with Jorge. Karla and Said join |
+| Dec 7 to 11 | Expand, test, connect to Jorge's backend, full MVP feature list |
+| Dec 11 | Prototype to the client |
+| To Jan 4 | Depth and more roles |
 
-Dates are the contract (see `/soda-quote` Step 5): new scope after kickoff goes to a `post-launch` task, not into the 15 Dec delivery.
+Daily short check-in with Jorge.
 
-## How to work on it
+## Decisions so far
 
-Same process Dan uses for Fawnroad flows:
+- Design everything with **full access** (director or admin). Roles (admin, producer, director, art lead, artist, editor, music lead, viewer) come later as visibility flags on the same screens.
+- Episode process: Brief and script, Cast, Board, Timeline, Delivery. The show holds shared context (characters, locations, asset library); episodes use it.
+- Feel: Wise simplicity, Duolingo friendliness, Headspace calm. CapCut and Vimeo for editor and review. One job per screen, one primary action, nothing custom in views.
+- Base design system: PerfectlyRad tokens (`~/projects/soda/perfectlyrad`). Light only, wireframe mode, add things little by little.
+- Decisions use backend names: Approve, Request changes, Reject. Statuses map to backend states (see `ui-system/copy-deck.md` in the client repo).
+- Recommended layout: `layouts/6-animos/` (Calm focus home, compact stepper, review with right rail).
 
-1. Start from the product as it is. Click through every screen of the live/staging app and write down what it does, before proposing anything.
-2. One flow at a time: name it by the user's goal ("Subir un video y exportarlo con subtítulos"), not by the screen.
-3. For each flow: entry point → steps → decision points → end state → what breaks or confuses.
-4. Current flows first, proposed flows second. Never mix them on the same board.
-5. Screenshot every state of the existing app with `/screens` once the URL and a login exist.
-6. Wireframes before UI. UI follows `/soda-front` (Typography component, tokens, 1px borders).
+## How to resume
 
-Deliverables live in (TODO: confirm with Dan) a Figma file / FigJam board for flows, linked from the ClickUp epic.
+1. `gh repo clone Subject-to-Change-Co/animos-app` and read `README.md`, then `ui-system/*.md` and `context/questions-for-jorge.md`.
+2. Open `layouts/index.html` in a browser.
+3. Next steps: Dan approves the rules sheets and the layout, Jorge answers the top questions (animOS API spec, separate frontend or his Next app, status after request changes, stage field, who locks picture), then build the UI system for real and the app on Jorge's stack (Next.js 16, React 19, Tailwind 4).
 
-## Stack / repo / environments
+## Rules for this project
 
-Everything below is unknown today. **Do not invent it** — fill it in when Jorge sends it.
-
-| | |
-|---|---|
-| Repo | TODO |
-| Stack | TODO |
-| Production URL | TODO |
-| Staging URL | TODO |
-| Test credentials | TODO (never in this file — 1Password / `.env.local`) |
-| Figma / design files | TODO |
-| Existing docs / specs | TODO |
-| Analytics | TODO |
-| Where tasks live on Jorge's side | TODO |
-
-## ClickUp
-
-Pattern (from `/soda-quote` Step 5): sales record in **Soda Ventas → Nuevos Leads** (`901324607712`), status `won` → added to **PLANNING** (`1400400000002254`) as the epic → client folder in **Clientes CS 2026** (`90138980015`) with lists `EPICS`, `PROJECTS`, `MINUTAS` → one task per phase in `PROJECTS` (`01 · …`).
-
-| Thing | ID |
-|---|---|
-| Lead / epic task | TODO — not created yet (ClickUp API token was invalid on 2026-12-01) |
-| Folder | TODO |
-| EPICS list | TODO |
-| PROJECTS list | TODO |
-| MINUTAS list | TODO |
-
-Seed tasks for `PROJECTS` (Dan, 2026-12-01 → 2026-12-15):
-
-| # | Task | Dates |
-|---|---|---|
-| 01 | Kickoff y accesos (repo, staging, credenciales, Figma, docs de Jorge) | 12-01 |
-| 02 | Inventario de features del software actual | 12-01 → 12-02 |
-| 03 | User flows: mapear flujos actuales | 12-01 → 12-03 |
-| 04 | User flows: flujos propuestos / simplificados | 12-04 → 12-05 |
-| 05 | Arquitectura de información de la app simple | 12-05 → 12-08 |
-| 06 | Wireframes app simple | 12-08 → 12-10 |
-| 07 | Diseño UI app simple | 12-10 → 12-14 |
-| 08 | 🚀 MEGACIERRE · Revisión con Jorge y handoff 15 dic | 12-15 |
-
-## Open questions — what we still need from Jorge
-
-- [ ] Access to the existing software: production + staging URLs and a test account
-- [ ] Repo access (GitHub/GitLab?) and the stack
-- [ ] Any existing docs, specs, roadmaps or feature lists
-- [ ] Figma / design files, brand assets (logo, colours, type), if any
-- [ ] Who the user is: target audience, main use cases, 2–3 real example projects
-- [ ] Analytics or usage data: which features people actually use
-- [ ] What "simple app" means for him: web only? mobile? replace the current UI or sit on top of it?
-- [ ] Who builds Phase 2 after design (his team, Soda, TBD)
-- [ ] Commercial terms: price, plan, anticipo, and whether this is a new quote or part of an existing agreement
-- [ ] Preferred channel + meeting cadence for reviews
+- Client confidential material (Jorge's docs, API, client prototype) stays in the client repo, never in this public skills repo.
+- Soda rates, budget and internal notes stay in `learnland-internal`.
+- Publish review artifacts after every change; Dan reviews live.
