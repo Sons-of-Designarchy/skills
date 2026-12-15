@@ -57,10 +57,10 @@ Banco de mensajes / 50 copys: 15 headlines, 10 asuntos, 15 copys cortos, 10 CTAs
 **Identidad**
 Logo / Ajuste fino sin cambiar el logo, versiones, ícono de app y avatar
 Color y tipografía / Expansión sobre los tokens actuales
-Elementos gráficos / Formas, patrones y composición nuevos
+Lineamientos gráficos / Formas, patrones y composición nuevos
 Íconos / Set base de 24 en el estilo de la marca
-Gráficos / Assets propios de la marca: ilustraciones, badges, UI, mockups y renders
-Intensidad / Cuánta marca va en cada lugar: La misma marca más sobria en producto, más suelta en redes
+Elementos de marca / Assets propios de la marca: ilustraciones, badges, UI, mockups y renders
+Marca por canal / La misma marca más sobria en producto, más suelta en redes
 Foto / Dirección y selección
 Prompting / Guía para generar imágenes on-brand con IA
 Motion / Logo animado y principios de movimiento
