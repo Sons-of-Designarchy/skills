@@ -25,7 +25,7 @@ Fase 2 · Messaging · 3 semanas / Qué decimos y a quién
 Fase 3 · Identidad · 4 semanas / Cómo nos vemos
 Entrega temprana · semana 5 / Primer entregable: logo ajustado, paleta expandida, tipografía (así funcionó con Yardzen)
 Fase 4 · Test the brand · 2 semanas / Master graphics de ejemplo, globales (no sus piezas reales), para probar todo junto y solidificar la marca
-Fase 5 · Document · 4 semanas / Brandbook vivo, Figma y Canva
+Fase 5 · Brand artifact · 4 semanas / Brandbook vivo, Figma y Canva
 Fase 6 · Master graphics · 4 semanas / Las piezas reales
 Handoff · 1 semana / Capacitación, lanzamiento, archivos
 Las fases se traslapan. EasyBroker: arranca 15 dic, 2 semanas inhábiles (22 dic–2 ene), cierre estimado 20 mar.
