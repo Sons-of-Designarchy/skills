@@ -28,7 +28,7 @@ Fase 4 · Test the brand · 2 semanas / Master graphics de ejemplo, globales (no
 Fase 5 · Document · 4 semanas / Brandbook vivo, Figma y Canva
 Fase 6 · Master graphics · 4 semanas / Las piezas reales
 Handoff · 1 semana / Capacitación, lanzamiento, archivos
-Las fases se traslapan. EasyBroker: arranca 15 dic, 2 semanas de fiestas (22 dic–2 ene), cierre estimado 20 mar.
+Las fases se traslapan. EasyBroker: arranca 15 dic, 2 semanas inhábiles (22 dic–2 ene), cierre estimado 20 mar.
 
 **Cómo trabajamos**
 - Revisión semanal de 30 min
@@ -52,7 +52,7 @@ Posicionamiento / Contra quién competimos y en qué somos distintos
 Audiencias / A quién le hablamos y qué problema le resolvemos
 Tono y voz / Atributos, referencias y cómo suena en producto, email y redes
 Historia / Antes y después del usuario, guion para la home
-Banco de mensajes / 50 copys: 15 headlines, 10 asuntos, 15 copys cortos, 10 CTAs
+Banco de mensajes / 50 mensajes en total: 15 headlines, 15 copys cortos, 10 asuntos de email, 10 CTAs. Para producto, marketing y alianzas
 
 **Identidad**
 Logo / Ajuste fino sin cambiar el logo, versiones, ícono de app y avatar
