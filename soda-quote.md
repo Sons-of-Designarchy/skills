@@ -339,6 +339,37 @@ Gotchas:
 
 ---
 
+## Brand Lift — productized branding (Dec 2026)
+
+Soda's branding product for companies that already have a base (web tokens, logo) but no soul. Built for EasyBroker; same structure fits Yardzen and the casasoda.com services page. "El producto manda": duration comes from the work, never from client dates.
+
+**Files:** `quotes/easybroker/` — `brand-lift.md` (source of truth), `brand-lift-onepager.html` (generic product), `brand-lift-easybroker-v1.html` + `Cotizacion-Brand-Lift-EasyBroker-v1.pdf` (the quote). ClickUp template list: 🧩 TEMPLATE · Brand Lift (`1400400000018220`).
+
+**Structure (EasyBroker v1, 10 weeks + 2 holiday weeks):**
+
+| Fase | Qué | Precio lista MXN |
+|---|---|---|
+| 1 · Discovery (1 sem) | Entrevista, prioridades, accesos, diagnóstico | $10,000 |
+| 2 · Messaging (2 sem, en conjunto con el cliente) | Posicionamiento, audiencias, tono y voz, historia, banco de 25 mensajes | $20,000 |
+| 3 · Identidad (4 sem) | Ajuste de logo + imagotipo, color y tipografía, lineamientos gráficos, íconos, elementos de marca, marca por canal, foto, prompting, motion | $55,000 (incl. primer entregable) |
+| Primer entregable · fecha fija | Logo ajustado, imagotipo, paleta, tipografía + lo que ya llevemos listo | — |
+| 4 · Master graphics (4 sem) | Test the brand (piezas de ejemplo, test de composiciones, ajustes) + templates de sus piezas más importantes; todo vive en el brand artifact, Figma y Canva | $55,000 |
+| 5 · Handoff (1 sem) | 2 capacitaciones grabadas, orden de lanzamiento, archivos | $10,000 |
+
+Subtotal $150,000 → Friends & Family −$25,000 → **$125,000 MXN** (~$6.8k USD). 3 pagos: $45k / $40k / $40k.
+
+**Rules learned (Dan, Dec 2026):**
+- Test the brand, master graphics and brand artifact are one phase: built at the same time. Master graphics is what we make; the brand artifact is where it lives.
+- Phases table on page 1 = one-line description per phase, not item lists (the cards below already list items).
+- Price **per phase** in the Inversión table, then subtotal, discount, total. Never a single "Brand Lift" line.
+- Quote in **MXN** for Mexican clients, with taxes as rows: `+ IVA 16%`, `− Retención ISR 10%`, `− Retención IVA 2/3`, **Total a pagar**. Applies when a persona moral pays Dan (persona física, honorarios / act. empresarial). Each payment row shows base + IVA − retenciones = neto.
+- Friends & Family discount as a yellow row, for mentors / close relationships. Show list price so the value is visible.
+- No "No incluye", no "Después / mes a mes", no "Siguiente paso" in the quote. Support after handoff = on demand, quoted per piece (mention only if asked).
+- Copy: "Ajuste de logo" (never just "Logo"), imagotipo is a must, "Lineamientos gráficos" (formas, patrones, composición) vs "Elementos de marca" (assets propios: ilustraciones, badges, UI, mockups), "Marca por canal" (producto sobria, redes suelta). "Semanas inhábiles", not "fiestas".
+- Layout: Helvetica, tables bordered, table text 12.5–14px with air; Libre Caslon Condensed labels next to titles; no rule above the footer.
+
+**Pricing reference:** Yardzen's branding never closed as the $24k proposal; it ran as ~+$2k USD/month on the marketing invoice for ~3 months (~$6k) on top of the $13k retainer. Market MX: freelance identity $40–80k MXN, mid studio with messaging + applications $150–300k, top studios $400k+.
+
 ## ClickUp field IDs (Nuevos Leads)
 
 | Field | ID |
