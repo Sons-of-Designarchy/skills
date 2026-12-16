@@ -362,7 +362,7 @@ Subtotal $150,000 → Friends & Family −$25,000 → **$125,000 MXN** (~$6.8k U
 - Test the brand, master graphics and brand artifact are one phase: built at the same time. Master graphics is what we make; the brand artifact is where it lives.
 - Phases table on page 1 = one-line description per phase, not item lists (the cards below already list items).
 - Price **per phase** in the Inversión table, then subtotal, discount, total. Never a single "Brand Lift" line.
-- Quote in **MXN** for Mexican clients, with taxes as rows: `+ IVA 16%`, `− Retención ISR 10%`, `− Retención IVA 2/3`, **Total a pagar**. Applies when a persona moral pays Dan (persona física, honorarios / act. empresarial). Each payment row shows base + IVA − retenciones = neto.
+- Quote in **MXN + IVA** for Mexican clients. The table ends at the total (before taxes); taxes go as **notes under the total**: "Más IVA 16%: $X", "Como persona moral, [cliente] retiene ISR 10% ($X) e IVA 2/3 ($X)", "Neto a depositar: $X". Retentions apply when a persona moral pays Dan (persona física, honorarios / act. empresarial); persona física → only IVA. Payment rows stay as base amounts ("3 pagos · más IVA").
 - Friends & Family discount as a yellow row, for mentors / close relationships. Show list price so the value is visible.
 - No "No incluye", no "Después / mes a mes", no "Siguiente paso" in the quote. Support after handoff = on demand, quoted per piece (mention only if asked).
 - Copy: "Ajuste de logo" (never just "Logo"), imagotipo is a must, "Lineamientos gráficos" (formas, patrones, composición) vs "Elementos de marca" (assets propios: ilustraciones, badges, UI, mockups), "Marca por canal" (producto sobria, redes suelta). "Semanas inhábiles", not "fiestas".
