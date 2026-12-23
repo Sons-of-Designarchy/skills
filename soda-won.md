@@ -44,7 +44,7 @@ Versión aprobada, precio final (MXN + IVA), fechas de pagos, arranque, primer e
 - Toda tarea lleva el campo **Epic** (relación de lista → `EPICS` del cliente) apuntando al epic operativo. Crear el campo en la lista de trabajo al ganar el cliente (field.create, `type: list_relationship`, `type_config.subcategory_id` = lista EPICS).
 - Quien ejecuta debe poder arrancar al día siguiente sin preguntar: tareas para **su primer bloque de horas**, cada una con estimado y "hecho =". La primera siempre es "Leer el proceso": nombra cuál proceso aplica y cuál NO. Sin precio ni link a la cotización.
 - Status `this sprint` → columna del **Tablero General** (`4-90138980015-2`). El space no tiene `next up`; `this sprint` es el equivalente.
-- Agregar `EPICS`, `MINUTAS` y `FASES` del cliente al filtro "Location NOT ANY" del Tablero General. ⚠ `view.update` resetea agrupación y orden si no los mandas: enviar siempre `grouping` (status, asc, collapsed), `sorting` (priority asc), `filters` y `settings` completos, y releer la vista al final.
+- Agregar `EPICS`, `MINUTAS` y `FASES` del cliente al filtro "Location NOT ANY" del Tablero General. ⚠ `view.update` borra todo lo que no mandes (agrupación, orden y **los campos de las tarjetas**). Antes de tocarla, leer la vista completa (`columns`, `grouping`, `sorting`, `filters`, `settings`) y mandarla entera con el cambio. Tarjetas del Tablero General: prioridad, asignados, fecha límite, tags y "PM's - Asignado a Revisión" (`cf_5bf9311c-…`); copia de referencia en la vista "Tablero General Sin - SODA" (`2ky3mh68-18673`). Releer al final.
 
 ## 6 · Cobros (solo en Soda Ventas)
 - Una subtarea del lead en Nuevos Leads por pago: `💰 Pago N · $X + IVA`, due = fecha del pago, asignada a Karla. Nunca en Clientes CS 2026.
