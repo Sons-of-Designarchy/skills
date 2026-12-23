@@ -22,6 +22,7 @@ MANAGED_SKILLS=(
   "soda-fawnroad:soda-fawnroad.md"
   "soda-tdm:soda-tdm.md"
   "soda-learnland:soda-learnland.md"
+  "soda-figma-review:soda-figma-review.md"
   "soda-help:soda-help.md"
   "soda-quote:soda-quote.md"
   "soda-ops:soda-ops.md"
@@ -40,6 +41,7 @@ Casa Soda — quick reference
     /soda-fawnroad   Fawnroad project guide (apps/web)
     /soda-tdm        Tierra de Monte Shopify theme + Karla/Dan hand-off loop
     /soda-learnland  Learn Land (Jorge) — AI video editor: user flows + simple app
+    /soda-figma-review  Figma comment loop: capture app, apply comments, recapture
     /soda-help       This quick reference, inside Claude Code
     /screens         Screenshot QA at fixed viewports
     /soda-quote      Client quotes and pricing

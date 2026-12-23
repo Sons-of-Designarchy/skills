@@ -96,6 +96,7 @@ That's it. `setup.sh` creates all the skill symlinks, installs nvm if you don't 
 | `/soda-finsera` | Working on Finsera (dashboard, thematic-baskets, portfolios, design-system) |
 | `/soda-yardzen` | Working on Yardzen (build-marketplace, design sandbox, back-office) |
 | `/soda-fawnroad` | Working on Fawnroad (apps/web) |
+| `/soda-figma-review` | Reviewing an app through Figma comments (capture → comments → apply → recapture) |
 | `/soda-learnland` | Working on Learn Land (Jorge's AI video editor — user flows + simple app) |
 | `/soda-help` | Quick reference — ports, commands, troubleshooting, "what do I run?" |
 | `/screens` | Screenshot QA — capture any app at desktop + mobile viewports |

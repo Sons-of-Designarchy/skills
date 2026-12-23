@@ -14,6 +14,7 @@ The Casa Soda skill set:
 | `/soda-finsera` | Finsera project guide — stack, theme system, workflows |
 | `/soda-yardzen` | Yardzen project guide — monorepo, Contentful, sandbox deploys |
 | `/soda-fawnroad` | Fawnroad project guide — stack, design system, flows |
+| `/soda-figma-review` | Figma comment loop — capture the app into Figma, apply review comments, recapture |
 | `/soda-learnland` | Learn Land project guide — Jorge's AI video editor, user flows + simple app |
 | `/soda-help` | Quick reference — ports, commands, troubleshooting |
 | `/screens` | Screenshot QA at fixed viewports |
