@@ -24,7 +24,7 @@ Load it together with `/soda-front` and the project skill (e.g. `/soda-yardzen`)
 - **One page holds only the latest round.** Old rounds go to an archive page, so comments never land on stale frames.
 - **One section per flow** (Dashboard, Account, "New design V1 · full flow"…). The section has a big title and a one-line subtitle explaining the flow.
 - **Each screen is a group:**
-  - A note frame named `Review · <screen>`. It holds the title, a mono `WHAT TO REVIEW` caption, and **3 bullets**: what was asked and why this screen achieves it.
+  - A note **group** (not a frame, so Figma shows no floating name label) named `Note · <screen>`. It holds the title and **1–2 bullets of a few words each**: what changed. No repeated captions and no restating the title. Cut anything the screenshot already shows.
   - Below it, the capture frame(s), named `<screen> · <state> · v0`. Each one has an image fill.
   - Behind the group, a rectangle named `Group bg`: rounded 24, fill **#DADADA** (between the section gray and white, so the mockup edges still show) and locked.
 - Captures are **2x PNGs**. The frame size is the PNG size / 2. No side of the uploaded image may exceed **4096px**; downscale if needed.
