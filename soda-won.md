@@ -13,11 +13,13 @@ Regla: la tarea del lead en **Nuevos Leads** es el registro único. Nunca se rec
 Versión aprobada, precio final (MXN + IVA), fechas de pagos, arranque, primer entregable, cierre. Sale de la cotización en `quotes/<slug>/`. La cotización enviada **no se edita** (artifact o PDF): se queda como está.
 
 ## 1 · ClickUp — el lead
+- Si el lead no existe en Nuevos Leads (pasó con EasyBroker), crearlo ahí directo en `won`.
 - Status → `won`.
 - Opportunity = total MXN sin IVA. Notes = versión aprobada + total. Next Step = "Kickoff".
 
 ## 2 · ClickUp — carpeta del cliente
-- Space **Clientes CS 2026** (`90138980015`): carpeta `<Cliente>` con listas `EPICS`, `PROJECTS`, `MINUTAS`. Cliente existente → reusar.
+- Space **Clientes CS 2026** (`90138980015`): carpeta `<Cliente>` con listas `EPICS`, `PROJECTS`, `MINUTAS`. Cliente existente → reusar (EasyBroker usa `Tasks` en lugar de `PROJECTS`).
+- La tarjeta del lead también se agrega a la lista `EPICS` del cliente.
 
 ## 3 · ClickUp — PLANNING
 - Agregar la tarea del lead al board **PLANNING** (`1400400000002254`) con *add task to list*. **No** moverla (falla por statuses).
@@ -29,11 +31,16 @@ Versión aprobada, precio final (MXN + IVA), fechas de pagos, arranque, primer e
 - `start_date` = arranque · `due_date` = cierre acordado. **Esa fecha no se mueve.**
 
 ## 5 · Fases en PROJECTS
-- Una tarea por fase de la cotización: `01 · …`, `02 · …`. Primera `next up`, resto `backlog`.
+- Una tarea por fase de la cotización **aprobada** (no de otra versión ni del template completo): `01 · …`, `02 · …`. La fase en curso `on going`, resto `backlog`.
 - Cada una con `start`/`due`, tag `fase`, ligada al epic y con "Epic: [nombre](url)" en la primera línea.
 - Hitos del cliente (aprobaciones, materiales, primer entregable) con tag `hito`.
 - Última: `NN · 🚀 MEGACIERRE · <entrega> <fecha>`, urgente, due = cierre.
 - Lo que aparezca después del arranque → tarea `post-launch`, nunca dentro del cierre.
+
+## 5b · Lo de mañana (siempre)
+- Quien ejecuta debe poder arrancar al día siguiente sin preguntar. Crear subtareas de la fase en curso para **su primer bloque de horas**, cada una con estimado y "hecho =".
+- La primera subtarea siempre es "Leer el proceso": nombra cuál proceso/cotización aplica y cuál NO.
+- Status `this sprint` → salen en la columna del **Tablero General** (vista del space Clientes CS 2026). El space no tiene status `next up`; `this sprint` es el equivalente.
 
 ## 6 · Cobros
 - Una tarea `hito` por pago: `💰 Pago N · $X + IVA`, due = fecha del pago. Asignada a Karla.
@@ -54,4 +61,4 @@ Versión aprobada, precio final (MXN + IVA), fechas de pagos, arranque, primer e
 - Commit en rama, nunca en `main`.
 
 ## Hecho con
-- **EasyBroker — Brand Lift Lean** (23 dic 2026): v2 Lean, $60,000 + IVA (F&F −$15k), arranque 15 dic, primer entregable 7 ene, cierre 30 ene. Pagos 5 ene y 30 ene, $30k c/u.
+- **EasyBroker — Brand Lift Lean** (23 dic 2026): v2 Lean, $60,000 + IVA (F&F −$15k), arranque 15 dic, primer entregable 7 ene, cierre 30 ene. Pagos 5 ene y 30 ene, $30k c/u. Epic [17tn049u5bc](https://app.clickup.com/t/17tn049u5bc). Primer bloque de Val (24 dic, 4 h): leer proceso → 2 rutas de imagotipo → paleta + tipografía → dejar para revisión.
