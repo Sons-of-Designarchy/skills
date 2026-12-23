@@ -23,6 +23,7 @@ MANAGED_SKILLS=(
   "soda-tdm:soda-tdm.md"
   "soda-help:soda-help.md"
   "soda-quote:soda-quote.md"
+  "soda-won:soda-won.md"
   "soda-ops:soda-ops.md"
   "soda-conversions:soda-conversions.md"
   "screens:screens.md"
@@ -41,6 +42,7 @@ Casa Soda — quick reference
     /soda-help       This quick reference, inside Claude Code
     /screens         Screenshot QA at fixed viewports
     /soda-quote      Client quotes and pricing
+    /soda-won        Lead aprobado → proyecto activo (checklist)
     /soda-conversions Ads, landings and funnels — what to measure, what to fix
 
   Dev servers:

@@ -15,6 +15,7 @@ The cheat sheet for anyone on the team. If someone loads this skill, answer thei
 | `/soda-tdm` | Working on Tierra de Monte (Shopify theme) — hand-off loop between Karla and Dan |
 | `/screens` | Screenshot QA — capture any app at desktop + mobile viewports |
 | `/soda-quote` | Client quotes and pricing |
+| `/soda-won` | Lead aprobado → proyecto activo |
 | `/soda-help` | This card |
 
 Rule of thumb: `/soda-front` + the skill for the repo you're in.

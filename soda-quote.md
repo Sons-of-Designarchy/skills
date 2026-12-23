@@ -242,6 +242,8 @@ or:
 
 ### Step 5 — Quote sent → epic (the sales-to-delivery handoff)
 
+Checklist completo para un lead ganado: `soda-won.md` (`/soda-won`).
+
 The quote task in **Soda Ventas → Pipeline Management → Nuevos Leads** (`901324607712`) is the single record. It never gets recreated.
 
 1. While selling, move its status: `cotizando` → `quote send` → `won` / `lost`. Fill Opportunity (MXN number, even though the field says USD), Notes, Next Step, Next action.
