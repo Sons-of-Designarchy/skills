@@ -242,7 +242,7 @@ or:
 
 ### Step 5 — Quote sent → epic (the sales-to-delivery handoff)
 
-Checklist completo para un lead ganado: `soda-won.md` (`/soda-won`).
+Checklist completo para un lead ganado: `soda-won.md` (`/soda-won`). **Desde 23 dic 2026 manda soda-won:** la tarjeta de venta ya NO es el epic ni va a PLANNING; se crea un epic operativo sin precio en Clientes CS 2026, y precio, pagos y cotización se quedan en Soda Ventas. Los puntos 3–5 de abajo quedan como historia.
 
 The quote task in **Soda Ventas → Pipeline Management → Nuevos Leads** (`901324607712`) is the single record. It never gets recreated.
 
